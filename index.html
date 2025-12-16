@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desa Simulasi Web Desa</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+  <div class="brand">
+    <div class="logo-wrapper">
+      <div class="logo-shape"></div>
+      <img src="images/Baturraden.png" class="logo" alt="Logo Desa">
+    </div>
+
+    <div class="brand-text">
+      <span class="brand-title">WEB PETA DESA</span>
+      <span class="brand-subtitle">REMPOAH</span>
+    </div>
+  </div>
+
+  <ul class="nav-menu">
+
+    <ul class="nav-menu">
+      <li><a href="#beranda">Beranda</a></li>
+      <li><a href="#profil-desa">Profil Desa</a></li>
+      <li><a href="#peta-kecamatan">Peta Kecamatan</a></li>
+      <li><a href="#peta-desa">Peta Desa</a></li>
+      <li><a href="#tanya-arah">Tanya Arah</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="beranda">
+    <div class="hero-content">
+      <h4>Selamat Datang di</h4>
+      <h1>WEB PETA DESA REMPOAH</h1>
+      <p>Wujudkan Pelayanan Desa Modern Dengan Web Peta Desa Interaktif</p>
+      <a href="#profil-desa" class="btn-hero">Smart System Terintegrasi</a>
+    </div>
+
+    <!-- MENU BULAT (TIDAK DIUBAH TAMPILANNYA) -->
+    <div class="menu-box">
+      <a href="#profil-desa" class="menu-item">
+        <img src="images/profil.png" alt="Profil Desa">
+        <span>Profil Desa</span>
+      </a>
+
+      <a href="peta-desa.html" class="menu-item">
+        <img src="images/ptdes.png" alt="Peta Desa">
+        <span>Peta Kecamatan</span>
+      </a>
+
+      <a href="peta-kecamatan.html" class="menu-item">
+        <img src="images/petkec.png" alt="Peta Kecamatan">
+        <span>Peta Desa</span>
+      </a>
+    </div>
+  </section>
+
+  
+<section class="profil-desa sejarah-section" id="profil-desa">
+  <h2 class="profil-title">Profil Desa</h2>
+
+  <div class="profil-container">
+    <!-- TEKS -->
+    <div class="profil-text">
+      <h3>SEJARAH DESA REMPOAH</h3>
+      <div class="line"></div>
+
+      <p>
+        Desa Rempoah di Kecamatan Baturraden, Kabupaten Banyumas, memiliki latar
+        belakang sejarah yang unik. Menurut cerita turun-temurun, desa ini berawal
+        dari petilasan Pancakoah sekitar tahun 1700-an, yaitu tempat pertapaan para
+        pangeran atau satria dari wilayah Banyumas untuk mencari petunjuk hidup.
+        Dari laku tapa tersebut muncul ajaran Pancakoah, yakni menghindari lima 
+        godaan hidup (molimo): madon, main, maling, mendem, dan madat.
+        
+        Nama Pancakoah kemudian menjadi sebutan pedukuhan yang menjadi cikal bakal 
+        Desa Rempoah. Kata Rempoah berasal dari “rem” yang berarti mengendalikan dan
+        “poah” yang berarti hawa nafsu, sehingga bermakna pesan agar manusia mampu
+         mengendalikan hawa nafsu dalam kehidupan.
+
+      </p>
+    </div>
+
+    <!-- FOTO -->
+    <div class="profil-foto">
+      <div class="foto-bg"></div>
+      <img src="images/desa.jpg" alt="Foto Desa Simulasi">
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- PETA KECAMATAN -->
+  <section class="peta-section peta-kecamatan" id="peta-kecamatan">
+    <h2 class="peta-title">Peta Kecamatan Baturraden</h2>
+
+    <div class="peta-text-full">
+      <h3>Kecamatan Baturraden</h3>
+      <div class="line"></div>
+
+      <p>
+        Kecamatan Baturraden merupakan salah satu kecamatan di Kabupaten Banyumas
+        yang memiliki potensi wisata, pertanian, dan sumber daya alam yang besar.
+      </p>
+    </div>
+
+    <div class="peta-box-full">
+      <iframe
+        src="kecamatan/index.html"
+        loading="lazy"
+        title="Peta Kecamatan Baturraden"></iframe>
+    </div>
+  </section>
+
+  <!-- PETA DESA -->
+  <section class="peta-section peta-desa" id="peta-desa">
+    <h2 class="peta-title">Peta Desa</h2>
+
+    <div class="peta-wrap">
+      <div class="peta-text">
+        <h3>Desa Rempoah</h3>
+        <div class="line"></div>
+
+        <p>
+          Desa Simulasi adalah bagian dari Kecamatan Baturraden
+          dengan batas wilayah yang jelas dan potensi
+          sumber daya lokal yang beragam.
+        </p>
+
+        <ul>
+          <li>Utara : Desa Karangtengah</li>
+          <li>Selatan : Desa Pandak</li>
+          <li>Barat : Desa Kebumen dan Desa Pamijen</li>
+          <li>Timur : Desa Kemutug Kidul</li>
+        </ul>
+      </div>
+
+      <div class="peta-box">
+        <iframe
+          src="desa/index.html"
+          loading="lazy"
+          title="Peta Desa Simulasi"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- TANYA ARAH -->
+  <section class="arah-section" id="tanya-arah">
+    <div class="arah-container">
+      <h3>Tanya Arah</h3>
+      <p>Masukkan lokasi awal dan tujuan untuk melihat rute di Google Maps</p>
+
+      <form action="https://www.google.com/maps/dir/" method="GET" target="_blank" class="arah-form">
+        <input type="hidden" name="api" value="1">
+
+        <div class="arah-field">
+          <label>Dari</label>
+          <input type="text" name="origin" placeholder="Contoh: Baturraden / Purwokerto" required>
+        </div>
+
+        <div class="arah-field">
+          <label>Ke</label>
+          <input type="text" name="destination" placeholder="Contoh: Desa Rempoah / Alun-alun Purwokerto / dll" required>
+        </div>
+
+        <button type="submit" class="arah-btn">🧭 Lihat Rute</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- TENTANG -->
+  <section class="about-creator" id="tentang">
+    <h2 class="creator-title">Tentang Pembuat</h2>
+
+    <div class="creator-wrap">
+      <div class="creator-photo-wrap">
+        <img src="images/me.jpg" alt="Foto Pembuat" class="creator-photo">
+      </div>
+
+      <div class="creator-info">
+        <h3 class="creator-name">Titis Ayuning Tias</h3>
+        <p class="creator-sub">Mahasiswa | Sistem informasi</p>
+
+        <div class="creator-meta">
+          <div><strong>NIM</strong> : 24SA21A276</div>
+          <div><strong>Kelas</strong> : SI24-KIPK</div>
+        </div>
+
+        <p class="creator-desc">
+          Website ini dikembangkan sebagai bagian dari pengembangan sistem informasi
+          geografis berbasis web yang bertujuan untuk mempermudah penyajian dan akses
+          data spasial secara interaktif.
+          Pembuat berperan dalam proses pengolahan data spasial, perancangan tampilan
+          antarmuka, serta integrasi peta digital agar mudah digunakan oleh masyarakat
+          maupun pengguna umum.
+          Dalam pengembangannya, website ini mengutamakan kemudahan penggunaan,
+          tampilan yang sederhana, serta kompatibilitas di berbagai perangkat
+          seperti desktop dan mobile.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <div class="footer-container">
+
+    <!-- LOGO -->
+    <div class="footer-logo">
+      <img src="images/Baturraden.png" alt="Logo Desa">
+    </div>
+
+    <!-- ABOUT -->
+    <div class="footer-about">
+      <h3>About</h3>
+      <p>📍 Jalan Raya Baturraden</p>
+      <p>📞 0895421936552</p>
+      <p>✉️ Titisat21@gmail.com</p>
+    </div>
+
+    <!-- LINK -->
+    <div class="footer-link">
+      <h3>Link</h3>
+      <a href="#beranda">Beranda</a>
+      <a href="#profil-desa">Struktur Organisasi</a>
+      <a href="#produk">Produk Desa</a>
+      <a href="#berita">Berita Desa</a>
+      <a href="#data">Data Desa</a>
+    </div>
+
+    <!-- SOSIAL -->
+    <div class="footer-sosial">
+      <h3>Media Sosial</h3>
+      <div class="sosial-icon">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- GARIS -->
+  <div class="footer-line"></div>
+
+  <!-- COPYRIGHT -->
+  <div class="footer-bottom">
+    <span>WEB DESA REMPOAH</span>
+    <span>© Copyrights. All rights reserved. WEB PETA DESA REMPOAH <strong>Version 4.0.0</strong></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+</body>
+</html>
